@@ -1,6 +1,6 @@
 {
   "name": "epsg-index-2",
-  "version": "2.1.2",
+  "version": "2.1.3",
   "main": "./all.js",
   "module": "./all.js",
   "type": "module",
