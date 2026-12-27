@@ -1,5 +1,13 @@
 {
   "compilerOptions": {
-    "types": ["node"]
-  }
+    "target": "ES2022",
+    "module": "NodeNext",
+    "types": ["node"],
+    "strict": true,
+    "noImplicitReturns": true,
+    "noUnusedLocals": true,
+    "skipLibCheck": true,
+    "noEmit": true
+  },
+  "include": ["tools", "test"]
 }
