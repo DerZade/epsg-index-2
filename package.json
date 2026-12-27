@@ -6,6 +6,7 @@
   "type": "module",
   "exports": {
     ".": "./all.js",
+    "./grids/*": "./grids/*",
     "./*": "./codes/*.js"
   },
   "homepage": "https://github.com/DerZade/epsg-index-2#readme",
@@ -47,6 +48,7 @@
     "build": "tsx tools/build.ts",
     "prepublishOnly": "npm run build",
     "format": "prettier --write .",
-    "type-check": "tsc --noEmit"
+    "type-check": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts"
   }
 }
